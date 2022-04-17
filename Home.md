@@ -5,8 +5,8 @@ If you believe that we should defund the police and you will still be OK, you ar
 
 
 
-The purpose Mason Prepaid legal is to provide a single source of information for use by potential attorneys, law enforcement, journalists, activists from across the political spectrum.  
-1.7-billion-dollar oil fraud and the resulting civil rights violations that have ensued.  
+The purpose Mason Prepaid legal is to provide a single source of information for use by potential attorneys, law enforcement, journalists, activists from across the political spectrum, and even those that are just curious.
+
 
 
 
