@@ -7,3 +7,7 @@
 
 2021-10
 [Trade secrets - proof #1](https://youtu.be/-0XyXT-zLd8)
+
+[Trade secrets- proof #2](https://youtu.be/KleI5bdlXxA)
+
+
